@@ -5,7 +5,7 @@ A small Express REST API (users + health check) backed by an in-memory store, us
 ## Commands
 
 - `npm run dev` — start the API with `node --watch` on http://localhost:3000 (`PORT` overrides)
-- `npm test` — run all tests with the built-in Node test 
+- `npm test` — run all tests with the built-in Node test
 
 ## Conventions
 

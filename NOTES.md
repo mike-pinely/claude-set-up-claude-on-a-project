@@ -1,4 +1,5 @@
 ## What did you put in your CLAUDE.md, and what did you deliberately leave out, and why?
+
 - A short one-line description what this project is.
 - Commands section with two command (npm run dev, npm test)
 - Convention seciont with two definitions (Use CommonJS, Write tests with `node:test`...)
@@ -9,6 +10,7 @@ I deliberately leave out some definitions from the init/default version. Just fo
 ## Which permission rules did you add, and what could go wrong without your deny rule?
 
 I added permission rules:
+
 - Allow: "Bash(npm test:*)"
 - Ask: "Bash(git push:*)"
 - Deny: "Read(./.env)"
